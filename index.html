@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Genesio Martins de Aguiar Neto | Farmácia e modelagem molecular</title>
+  <meta name="description" content="Genesio Martins de Aguiar Neto estuda Farmácia, pesquisa modelagem molecular no LABIMM da UFBA e desenvolve software científico e projetos sob medida.">
+  <link rel="canonical" href="https://exulansis11.github.io/">
+  <meta property="og:type" content="profile">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:title" content="Genesio Martins de Aguiar Neto | Farmácia e modelagem molecular">
+  <meta property="og:description" content="Genesio Martins de Aguiar Neto estuda Farmácia, pesquisa modelagem molecular no LABIMM da UFBA e desenvolve software científico e projetos sob medida.">
+  <meta property="og:url" content="https://exulansis11.github.io/">
+  <meta name="theme-color" content="#F3F6F7">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="caixa.js"></script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ProfilePage",
+    "url": "https://exulansis11.github.io/",
+    "mainEntity": {
+      "@type": "Person",
+      "name": "Genesio Martins de Aguiar Neto",
+      "alternateName": ["Neto Aguiar", "Genesio Aguiar"],
+      "url": "https://exulansis11.github.io/",
+      "email": "mailto:aguiar.gmn@gmail.com",
+      "affiliation": [
+        {"@type": "CollegeOrUniversity", "name": "Faculdade Santo Antônio"},
+        {
+          "@type": "ResearchOrganization",
+          "name": "Laboratório de Bioinformática e Modelagem Molecular (LABIMM), UFBA",
+          "url": "https://farmacia.ufba.br/laboratorio-de-bioinformatica-e-modelagem-molecular"
+        }
+      ],
+      "knowsAbout": ["Farmácia", "Modelagem molecular", "Dinâmica molecular", "Acoplamento molecular", "Triagem virtual", "Python", "Shell"],
+      "sameAs": ["https://github.com/exulansis11"]
+    }
+  }
+  </script>
+</head>
+<body>
+  <a class="pular" href="#conteudo">Pular para o conteúdo</a>
+  <header>
+    <strong>Genesio Aguiar Neto</strong>
+    <nav>
+      <a href="#pesquisa">Pesquisa</a>
+      <a href="#ferramentas">Ferramentas</a>
+      <a href="#projetos">Projetos</a>
+      <a href="#contato">Contato</a>
+    </nav>
+  </header>
+  <main id="conteudo">
+    <div class="topo">
+      <div>
+        <h1>Genesio Martins de Aguiar Neto</h1>
+        <p>Estudo Farmácia na Faculdade Santo Antônio e pesquiso modelagem molecular no LABIMM, na UFBA, em Salvador. Também desenvolvo software para pesquisa e projetos sob medida.</p>
+        <div class="acoes">
+          <a class="botao" href="mailto:aguiar.gmn@gmail.com">Escrever um e-mail</a>
+          <a href="#ferramentas">Ver as ferramentas</a>
+        </div>
+      </div>
+      <figure hidden>
+        <canvas role="img" aria-label="Proteína em verde e ligante em amarelo na caixa de simulação"></canvas>
+        <figcaption>
+          <p aria-live="polite">Na simulação, a molécula que sai por um lado da caixa volta pelo outro e parece quebrada.</p>
+          <p>Ilustração do que o <a href="https://github.com/exulansis11/remove-pbc-gromacs">remove-pbc-gromacs</a> faz.</p>
+        </figcaption>
+        <button class="botao" type="button" aria-pressed="false">Corrigir a trajetória</button>
+      </figure>
+    </div>
+    <section id="pesquisa">
+      <h2>Pesquisa</h2>
+      <div>
+        <p>Faço parte do grupo do <a href="https://farmacia.ufba.br/laboratorio-de-bioinformatica-e-modelagem-molecular">Laboratório de Bioinformática e Modelagem Molecular (LABIMM)</a>, da Faculdade de Farmácia da UFBA. O laboratório usa métodos computacionais para planejar fármacos, principalmente contra doenças negligenciadas.</p>
+        <article>
+          <h3>Compostos contra a doença de Chagas</h3>
+          <p>Triagem virtual, acoplamento e dinâmica molecular para encontrar compostos que atuem na tripanotiona redutase (TcTR), enzima do parasita <i>Trypanosoma cruzi</i>.</p>
+        </article>
+        <article>
+          <h3>Extratos de mamona e bactérias</h3>
+          <p>Projeto de 2018 a 2019 que usou ressonância magnética nuclear (RMN) para avaliar o efeito de extratos de <i>Ricinus communis</i> no metabolismo de bactérias Gram-positivas.</p>
+        </article>
+        <article>
+          <h3>Genes de interesse em plantas</h3>
+          <p>Projeto sobre o uso da biologia molecular para caracterizar genes de interesse em plantas.</p>
+        </article>
+      </div>
+    </section>
+    <section id="ferramentas">
+      <h2>Ferramentas científicas</h2>
+      <div>
+        <p>Programas disponíveis no GitHub que escrevi para etapas do trabalho com proteínas e ligantes.</p>
+        <article>
+          <h3><a href="https://github.com/exulansis11/docking-to-md">docking-to-md</a></h3>
+          <p>Leva do acoplamento no AutoDock4 até o pacote de dinâmica molecular no GROMACS, pronto para rodar no cluster, com um único comando.</p>
+          <p class="tecnologias">Shell, Python, AutoDock4, GROMACS, PBS</p>
+        </article>
+        <article>
+          <h3><a href="https://github.com/exulansis11/remove-pbc-gromacs">remove-pbc-gromacs</a></h3>
+          <p>Corrige trajetórias em que a molécula parece atravessar a borda da caixa de simulação, confere o resultado e gera arquivos limpos para análise.</p>
+          <p class="tecnologias">Python, Shell, GROMACS, MDAnalysis</p>
+        </article>
+        <article>
+          <h3><a href="https://github.com/exulansis11/ftmap-hotspot-hca">ftmap-hotspot-hca</a></h3>
+          <p>Agrupa por semelhança os pontos de uma proteína com maior chance de receber um fármaco, a partir dos resultados do FTMap.</p>
+          <p class="tecnologias">Python, PyMOL, XDrugPy</p>
+        </article>
+      </div>
+    </section>
+    <section id="projetos">
+      <h2>Projetos sob medida e startups</h2>
+      <div>
+        <p>Também trabalho em projetos sob medida e com startups: aplicativos web, sites e automação de tarefas.</p>
+        <p>Se você tem uma ideia ou um processo para melhorar, conte por e-mail o que precisa, para quem é e em que prazo.</p>
+      </div>
+    </section>
+    <section id="contato">
+      <h2>Contato</h2>
+      <div>
+        <p>E-mail: <a href="mailto:aguiar.gmn@gmail.com">aguiar.gmn@gmail.com</a></p>
+        <p>GitHub: <a href="https://github.com/exulansis11">exulansis11</a></p>
+      </div>
+    </section>
+  </main>
+  <footer>Genesio Martins de Aguiar Neto</footer>
+</body>
+</html>
